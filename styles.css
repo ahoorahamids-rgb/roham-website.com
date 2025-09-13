@@ -1,0 +1,8 @@
+body {font-family: Tahoma, Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#222;}
+header {background:#0b2240; color:#fff; padding:20px; text-align:center;}
+header h1 {margin:0;}
+nav a {color:#ffd700; text-decoration:none; margin:0 8px;}
+#hero {padding:40px; text-align:center; background:#e5e9f2;}
+section {padding:20px;}
+h2 {color:#0b2240;}
+footer {background:#071629; color:#ccc; text-align:center; padding:10px; margin-top:20px;}
